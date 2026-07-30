@@ -299,6 +299,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[Agentset](https://github.com/agentset-ai/mcp-server)** - RAG MCP for your [Agentset](https://agentset.ai/) data.
 - **[Alertmanager](https://github.com/ntk148v/alertmanager-mcp-server)** - A Model Context Protocol (MCP) server that enables AI assistants to integrate with Prometheus Alertmanager
 - **[Algorand](https://github.com/GoPlausible/algorand-mcp)** - A comprehensive MCP server for tooling interactions(40+) and resource accessibility(60+) plus many useful prompts to interact with Algorand Blockchain.
+- **[AlphaCouncil](https://github.com/Zhao73/alphacouncil-agent)** - A simulated investment committee for equity research: 27 investor-method lenses (Buffett, Munger, Graham, Burry, Taleb…) read the same filings and disagree, then a bull/bear debate and a portfolio-manager verdict. 31 keyless tools (SEC EDGAR, CBOE options, quotes, macro, news), zero dependencies, zero API keys.
 - **[Android MCP](https://github.com/minhalvp/android-mcp-server)** - 📲 An MCP server that provides control over Android devices through ADB. Offers device screenshot capture, UI layout analysis, package management, and ADB command execution capabilities.
 - **[AniList](https://github.com/yuna0x0/anilist-mcp)** - AniList MCP server for accessing AniList API data
 - **[AnkiConnect](https://github.com/spacholski1225/anki-connect-mcp)** - AnkiConnect MCP server for interacting with Anki via AnkiConnect.
